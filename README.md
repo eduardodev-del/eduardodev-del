@@ -51,8 +51,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=eduardodev-del&show_icons=true&hide_border=true&bg_color=0b0221&title_color=00f0ff&text_color=ffffff&icon_color=ff2bd6&ring_color=f5f06a&count_private=true" alt="Estatísticas GitHub"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardodev-del&layout=compact&hide_border=true&bg_color=0b0221&title_color=00f0ff&text_color=ffffff" alt="Linguagens mais usadas"/>
+<img height="190" src="./profile-summary-card-output/2077/3-stats.svg" alt="Estatísticas GitHub"/>
+<img height="190" src="./profile-summary-card-output/2077/2-most-commit-language.svg" alt="Linguagens mais usadas"/>
 
 <br/>
 
